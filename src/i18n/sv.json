@@ -716,11 +716,6 @@
     "agreePrefix": "Genom att beställa godkänner du våra",
     "agreeAnd": "och vår"
   },
-  "cookie": {
-    "message": "Vi använder cookies för att förbättra din upplevelse och analysera webbplatstrafik.",
-    "accept": "Acceptera",
-    "decline": "Avböj"
-  },
   "faq": {
     "metaTitle": "Vanliga frågor — MOAR Bar",
     "metaDescription": "Leverans, prenumeration, returer och vad som finns i baren. Snabba svar innan du beställer MOAR.",

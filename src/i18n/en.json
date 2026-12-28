@@ -716,11 +716,6 @@
     "agreePrefix": "By placing your order you agree to our",
     "agreeAnd": "and"
   },
-  "cookie": {
-    "message": "We use cookies to improve your experience and analyze site traffic.",
-    "accept": "Accept",
-    "decline": "Decline"
-  },
   "faq": {
     "metaTitle": "FAQ — MOAR Bar",
     "metaDescription": "Delivery, subscriptions, returns and what's in the bar. Quick answers before you order MOAR.",

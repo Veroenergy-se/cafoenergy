@@ -107,9 +107,9 @@ const en: Record<LegalKey, LegalDoc> = {
   },
   cookies: {
     title: 'Cookie policy',
-    updated: 'Last updated 11 October 2026',
+    updated: 'Last updated 28 December 2026',
     intro: [
-      'We do not use advertising or analytics cookies. The site stores a few small things in your browser so it works the way you expect. They stay on your device and are not shared with us.',
+      'We do not use advertising or analytics cookies, and we do not use cookies at all. The site stores a few small things in your browser so it works the way you expect. They stay on your device and are not shared with us.',
     ],
     sections: [
       {
@@ -117,7 +117,6 @@ const en: Record<LegalKey, LegalDoc> = {
         list: [
           'cafo-lang: your language choice (English or Swedish).',
           'cafo-cart: the products in your cart.',
-          'cafo-cookie-consent: the choice you made in the cookie banner.',
           'cafo-waitlist-popup: whether you closed or answered the waitlist pop-up, so we do not show it again too soon.',
         ],
       },
@@ -130,7 +129,7 @@ const en: Record<LegalKey, LegalDoc> = {
       {
         h: 'Your choices',
         p: [
-          'You can change your choice at any time with the cookie button in the bottom-left corner, and you can clear the stored data in your browser settings. If we ever add analytics, we will ask for your consent first.',
+          'You can clear any of this stored data at any time in your browser settings. If we ever add analytics or anything that does require consent, we will ask for it first and update this page.',
         ],
       },
     ],
@@ -261,9 +260,9 @@ const sv: Record<LegalKey, LegalDoc> = {
   },
   cookies: {
     title: 'Cookiepolicy',
-    updated: 'Senast uppdaterad 11 oktober 2026',
+    updated: 'Senast uppdaterad 28 december 2026',
     intro: [
-      'Vi använder inga cookies för annonser eller statistik. Sajten sparar några små saker i din webbläsare så att den fungerar som du förväntar dig. De stannar på din enhet och delas inte med oss.',
+      'Vi använder inga cookies för annonser eller statistik, och vi använder inga cookies alls. Sajten sparar några små saker i din webbläsare så att den fungerar som du förväntar dig. De stannar på din enhet och delas inte med oss.',
     ],
     sections: [
       {
@@ -271,7 +270,6 @@ const sv: Record<LegalKey, LegalDoc> = {
         list: [
           'cafo-lang: ditt språkval (engelska eller svenska).',
           'cafo-cart: produkterna i din varukorg.',
-          'cafo-cookie-consent: ditt val i cookiebannern.',
           'cafo-waitlist-popup: om du har stängt eller svarat på väntelistans pop-up, så att vi inte visar den igen för tidigt.',
         ],
       },
@@ -284,7 +282,7 @@ const sv: Record<LegalKey, LegalDoc> = {
       {
         h: 'Dina val',
         p: [
-          'Du kan ändra ditt val när som helst med cookieknappen nere till vänster, och du kan rensa sparad data i webbläsarens inställningar. Om vi någon gång lägger till statistikverktyg frågar vi om ditt samtycke först.',
+          'Du kan när som helst rensa sparad data i webbläsarens inställningar. Om vi någon gång lägger till statistikverktyg eller något annat som kräver samtycke frågar vi om det först och uppdaterar den här sidan.',
         ],
       },
     ],
