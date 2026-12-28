@@ -14,7 +14,7 @@ const PHOTOS = {
   flip: '/images/community-frontflip.jpg',
   padel: '/images/community-padel.jpg',
   jump: '/images/community-triple360.jpg',
-  founders: '/images/founders.jpg',
+  founders: '/images/founders-standing.jpg',
 }
 
 function Eyebrow({ children, className = '' }: { children: React.ReactNode; className?: string }) {

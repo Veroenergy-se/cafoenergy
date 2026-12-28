@@ -25,7 +25,7 @@ function Opening() {
           transition={{ duration: 0.9, ease }}
         >
           <i className="absolute left-1/2 -top-3.5 w-28 h-7 -translate-x-1/2 rotate-2 bg-caforange/55" aria-hidden="true" />
-          <img src="/images/founders.jpg" alt={t('about.opening.alt')} className="w-full aspect-[4/3] object-cover" />
+          <img src="/images/founders-sitting.jpg" alt={t('about.opening.alt')} className="w-full aspect-[4/3] object-cover" />
         </motion.figure>
         <div>
           <h1 className="font-display uppercase leading-[0.95] text-[clamp(2.2rem,5.6vw,5.4rem)]">
