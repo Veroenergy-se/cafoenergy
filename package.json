@@ -21,7 +21,7 @@
     "react-helmet-async": "^3.0.0",
     "react-i18next": "^17.0.1",
     "react-router-dom": "^7.13.2",
-    "three": "^0.160.0"
+    "three": "^0.160.1"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.2.2",
