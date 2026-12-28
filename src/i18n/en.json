@@ -673,7 +673,8 @@
     "terms": "Terms of purchase",
     "shipping": "Shipping & returns",
     "cookies": "Cookie policy",
-    "orgNumber": "Org. no."
+    "orgNumber": "Org. no.",
+    "manageSubscription": "Manage subscription"
   },
   "cart": {
     "title": "Your cart",

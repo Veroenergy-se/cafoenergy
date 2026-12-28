@@ -24,6 +24,7 @@ export default function Footer() {
         { to: '/faq', label: 'FAQ' },
         { to: '/contact', label: t('nav.contact') },
         { to: '/shipping-returns', label: t('footer.shipping') },
+        { to: 'https://billing.stripe.com/p/login/eVq14ng5A3UPgyb8VncMM00', label: t('footer.manageSubscription'), external: true },
       ],
     },
     {
@@ -50,7 +51,13 @@ export default function Footer() {
               <h4 className="font-accent text-xs uppercase tracking-[0.2em] font-semibold text-accent">{col.title}</h4>
               <ul className="mt-4 space-y-2.5">
                 {col.links.map((l) => (
-                  <li key={l.to}><Link to={l.to} className={linkClass}>{l.label}</Link></li>
+                  <li key={l.to}>
+                    {'external' in l && l.external ? (
+                      <a href={l.to} target="_blank" rel="noopener noreferrer" className={linkClass}>{l.label}</a>
+                    ) : (
+                      <Link to={l.to} className={linkClass}>{l.label}</Link>
+                    )}
+                  </li>
                 ))}
               </ul>
             </nav>

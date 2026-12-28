@@ -673,7 +673,8 @@
     "terms": "Köpvillkor",
     "shipping": "Frakt & returer",
     "cookies": "Cookiepolicy",
-    "orgNumber": "Org.nr"
+    "orgNumber": "Org.nr",
+    "manageSubscription": "Hantera prenumeration"
   },
   "cart": {
     "title": "Din varukorg",
