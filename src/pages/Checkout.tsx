@@ -1,6 +1,5 @@
 import { useState, useEffect, type FormEvent } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { Helmet } from 'react-helmet-async'
 import { useTranslation } from 'react-i18next'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useCart } from '@/providers/CartProvider'
@@ -33,20 +32,23 @@ export default function Checkout() {
   }, [])
   const [form, setForm] = useState({ name: '', email: '', address: '', city: '', zip: '' })
 
+  // react-helmet-async's <title> doesn't reliably apply on this page (React 19
+  // compatibility issue — confirmed stuck empty in the DOM); set it directly instead.
+  useEffect(() => {
+    document.title = `${t('checkout.title')} — MOAR Bar`
+  }, [t])
+
   if (items.length === 0 && step !== 'confirmed') {
     return (
-      <>
-        <Helmet><title>{t('checkout.title')} — MOAR Bar</title></Helmet>
-        <section data-tone="cream" className="text-fg min-h-[75vh] grid items-center pt-32 pb-20">
-          <div className="page-container">
-            <h1 className="font-display uppercase leading-[0.92] text-[clamp(2.6rem,9vw,8rem)] max-w-[12ch]">{t('checkout.emptyTitle')}</h1>
-            <p className="mt-6 font-accent text-[clamp(16px,1.5vw,20px)]">{t('checkout.emptyText')}</p>
-            <Link to="/shop" className="mt-9 inline-block bg-brown text-off-white px-7 py-5 font-accent text-sm uppercase tracking-[0.14em] font-semibold hover:-translate-y-0.5 transition-transform">
-              {t('checkout.shopNow')} →
-            </Link>
-          </div>
-        </section>
-      </>
+      <section data-tone="cream" className="text-fg min-h-[75vh] grid items-center pt-32 pb-20">
+        <div className="page-container">
+          <h1 className="font-display uppercase leading-[0.92] text-[clamp(2.6rem,9vw,8rem)] max-w-[12ch]">{t('checkout.emptyTitle')}</h1>
+          <p className="mt-6 font-accent text-[clamp(16px,1.5vw,20px)]">{t('checkout.emptyText')}</p>
+          <Link to="/shop" className="mt-9 inline-block bg-brown text-off-white px-7 py-5 font-accent text-sm uppercase tracking-[0.14em] font-semibold hover:-translate-y-0.5 transition-transform">
+            {t('checkout.shopNow')} →
+          </Link>
+        </div>
+      </section>
     )
   }
 
@@ -156,100 +158,97 @@ export default function Checkout() {
   )
 
   return (
-    <>
-      <Helmet><title>{t('checkout.title')} — MOAR Bar</title></Helmet>
-
-      <section data-tone="cream" className="text-fg pt-32 pb-24 lg:pt-40 min-h-[80vh]">
-        <div className="page-container">
-          <AnimatePresence mode="wait">
-            {step === 'confirmed' ? (
-              <motion.div key="confirmed" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="py-10">
-                <h1 className="font-display uppercase leading-[0.92] text-[clamp(2.6rem,9vw,8rem)]">
-                  <span className="text-accent">{t('checkout.confirmedTitle')}</span>
+    <section data-tone="cream" className="text-fg pt-32 pb-24 lg:pt-40 min-h-[80vh]">
+      <div className="page-container">
+        <AnimatePresence mode="wait">
+          {step === 'confirmed' ? (
+            <motion.div key="confirmed" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="py-10">
+              <h1 className="font-display uppercase leading-[0.92] text-[clamp(2.6rem,9vw,8rem)]">
+                <span className="text-accent">{t('checkout.confirmedTitle')}</span>
+              </h1>
+              <p className="mt-6 max-w-[44ch] font-accent text-[clamp(16px,1.5vw,20px)] leading-relaxed">{t('checkout.confirmedText')}</p>
+              <Link to="/" className="mt-9 inline-block bg-brown text-off-white px-7 py-5 font-accent text-sm uppercase tracking-[0.14em] font-semibold hover:-translate-y-0.5 transition-transform">
+                {t('checkout.backHome')} →
+              </Link>
+            </motion.div>
+          ) : (
+            <motion.div key={step} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -16 }} transition={{ duration: 0.3 }}>
+              <div className="flex flex-wrap items-end justify-between gap-6">
+                <h1 className="font-display uppercase leading-[0.92] text-[clamp(2.6rem,8vw,7rem)]">
+                  {step === 'cart' ? t('checkout.orderSummary') : t('checkout.shippingDetails')}
                 </h1>
-                <p className="mt-6 max-w-[44ch] font-accent text-[clamp(16px,1.5vw,20px)] leading-relaxed">{t('checkout.confirmedText')}</p>
-                <Link to="/" className="mt-9 inline-block bg-brown text-off-white px-7 py-5 font-accent text-sm uppercase tracking-[0.14em] font-semibold hover:-translate-y-0.5 transition-transform">
-                  {t('checkout.backHome')} →
-                </Link>
-              </motion.div>
-            ) : (
-              <motion.div key={step} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -16 }} transition={{ duration: 0.3 }}>
-                <div className="flex flex-wrap items-end justify-between gap-6">
-                  <h1 className="font-display uppercase leading-[0.92] text-[clamp(2.6rem,8vw,7rem)]">
-                    {step === 'cart' ? t('checkout.orderSummary') : t('checkout.shippingDetails')}
-                  </h1>
-                  <ol className="flex gap-2 font-accent text-xs uppercase tracking-[0.18em] font-semibold" aria-label={t('checkout.title')}>
-                    {steps.map((s, i) => (
-                      <li key={s} className={`px-3 py-2 border-[3px] ${i <= stepIndex ? 'bg-accent border-accent text-brown' : 'border-fg/30 opacity-60'}`}>
-                        {i + 1} · {s === 'cart' ? t('checkout.orderSummary') : t('checkout.shippingDetails')}
-                      </li>
-                    ))}
-                  </ol>
-                </div>
+                <ol className="flex gap-2 font-accent text-xs uppercase tracking-[0.18em] font-semibold" aria-label={t('checkout.title')}>
+                  {steps.map((s, i) => (
+                    <li key={s} className={`px-3 py-2 border-[3px] ${i <= stepIndex ? 'bg-accent border-accent text-brown' : 'border-fg/30 opacity-60'}`}>
+                      {i + 1} · {s === 'cart' ? t('checkout.orderSummary') : t('checkout.shippingDetails')}
+                    </li>
+                  ))}
+                </ol>
+              </div>
 
-                <div className="mt-12 grid lg:grid-cols-[1fr_400px] gap-10 lg:gap-14 items-start">
-                  {step === 'cart' ? (
-                    <div className="border-t-[3px] border-fg">
-                      {items.map((item) => {
-                        const product = getProduct(item.productId)
-                        if (!product) return null
-                        return (
-                          <div key={item.productId} className="flex items-center gap-4 sm:gap-6 py-5 border-b-[1.5px] border-fg/25">
-                            <img src={product.image} alt="" className="w-20 h-20 sm:w-24 sm:h-24 object-contain shrink-0" />
-                            <div className="flex-1 min-w-0">
-                              <div className="flex items-center gap-2 flex-wrap">
-                                <h3 className="font-display uppercase text-[clamp(1rem,1.8vw,1.3rem)] leading-tight">{t(product.nameKey)}</h3>
-                                {item.subscription && (
-                                  <span className="font-accent text-[10px] font-bold uppercase tracking-[0.14em] bg-accent text-brown px-2 py-1">{t('cart.monthly')}</span>
-                                )}
-                              </div>
-                              <p className="mt-1 font-accent text-sm opacity-65">{t(product.descriptionKey)}</p>
-                              <div className="mt-3 flex items-center gap-4">
-                                <div className="flex items-center border-[2px] border-fg">
-                                  <button onClick={() => updateQuantity(item.productId, item.quantity - 1)} className="w-8 h-8 font-display hover:bg-fg/10" aria-label="−1">−</button>
-                                  <span className="w-8 text-center font-accent font-semibold text-sm">{item.quantity}</span>
-                                  <button onClick={() => updateQuantity(item.productId, item.quantity + 1)} className="w-8 h-8 font-display hover:bg-fg/10" aria-label="+1">+</button>
-                                </div>
-                                <button onClick={() => removeItem(item.productId)} className="font-accent text-xs uppercase tracking-[0.14em] opacity-60 hover:opacity-100 underline underline-offset-4">
-                                  {t('cart.remove')}
-                                </button>
-                              </div>
+              <div className="mt-12 grid lg:grid-cols-[1fr_400px] gap-10 lg:gap-14 items-start">
+                {step === 'cart' ? (
+                  <div className="border-t-[3px] border-fg">
+                    {items.map((item) => {
+                      const product = getProduct(item.productId)
+                      if (!product) return null
+                      return (
+                        <div key={item.productId} className="flex items-center gap-4 sm:gap-6 py-5 border-b-[1.5px] border-fg/25">
+                          <img src={product.image} alt="" className="w-20 h-20 sm:w-24 sm:h-24 object-contain shrink-0" />
+                          <div className="flex-1 min-w-0">
+                            <div className="flex items-center gap-2 flex-wrap">
+                              <h3 className="font-display uppercase text-[clamp(1rem,1.8vw,1.3rem)] leading-tight">{t(product.nameKey)}</h3>
+                              {item.subscription && (
+                                <span className="font-accent text-[10px] font-bold uppercase tracking-[0.14em] bg-accent text-brown px-2 py-1">{t('cart.monthly')}</span>
+                              )}
                             </div>
-                            <span className="font-display text-[clamp(1rem,1.8vw,1.3rem)] whitespace-nowrap">
-                              {formatPrice(itemUnitPrice(item, product, currency) * item.quantity, currency)}
-                            </span>
+                            <p className="mt-1 font-accent text-sm opacity-65">{t(product.descriptionKey)}</p>
+                            <div className="mt-3 flex items-center gap-4">
+                              <div className="flex items-center border-[2px] border-fg">
+                                <button onClick={() => updateQuantity(item.productId, item.quantity - 1)} className="w-8 h-8 font-display hover:bg-fg/10" aria-label="−1">−</button>
+                                <span className="w-8 text-center font-accent font-semibold text-sm">{item.quantity}</span>
+                                <button onClick={() => updateQuantity(item.productId, item.quantity + 1)} className="w-8 h-8 font-display hover:bg-fg/10" aria-label="+1">+</button>
+                              </div>
+                              <button onClick={() => removeItem(item.productId)} className="font-accent text-xs uppercase tracking-[0.14em] opacity-60 hover:opacity-100 underline underline-offset-4">
+                                {t('cart.remove')}
+                              </button>
+                            </div>
                           </div>
-                        )
-                      })}
-                    </div>
-                  ) : (
-                    <div>
-                      <button onClick={() => setStep('cart')} className="mb-6 font-accent text-sm opacity-70 hover:opacity-100">← {t('checkout.backToCart')}</button>
-                      <form onSubmit={handleSubmit} id="checkout-form" className="grid sm:grid-cols-2 gap-5">
-                        {inputs.map((f) => (
-                          <label key={f.key} className={f.wide ? 'sm:col-span-2' : ''}>
-                            <span className={label}>{f.label}</span>
-                            <input
-                              required
-                              type={f.type ?? 'text'}
-                              autoComplete={f.auto}
-                              value={form[f.key]}
-                              onChange={(e) => setForm((prev) => ({ ...prev, [f.key]: e.target.value }))}
-                              placeholder={f.ph}
-                              className={field}
-                            />
-                          </label>
-                        ))}
-                      </form>
-                    </div>
-                  )}
-                  {summary}
-                </div>
-              </motion.div>
-            )}
-          </AnimatePresence>
-        </div>
-      </section>
-    </>
+                          <span className="font-display text-[clamp(1rem,1.8vw,1.3rem)] whitespace-nowrap">
+                            {formatPrice(itemUnitPrice(item, product, currency) * item.quantity, currency)}
+                          </span>
+                        </div>
+                      )
+                    })}
+                  </div>
+                ) : (
+                  <div>
+                    <button onClick={() => setStep('cart')} className="mb-6 font-accent text-sm opacity-70 hover:opacity-100">← {t('checkout.backToCart')}</button>
+                    <form onSubmit={handleSubmit} id="checkout-form" className="grid sm:grid-cols-2 gap-5">
+                      {inputs.map((f) => (
+                        <label key={f.key} className={f.wide ? 'sm:col-span-2' : ''}>
+                          <span className={label}>{f.label}</span>
+                          <input
+                            required
+                            type={f.type ?? 'text'}
+                            autoComplete={f.auto}
+                            value={form[f.key]}
+                            onChange={(e) => setForm((prev) => ({ ...prev, [f.key]: e.target.value }))}
+                            placeholder={f.ph}
+                            className={field}
+                          />
+                        </label>
+                      ))}
+                    </form>
+                  </div>
+                )}
+                {summary}
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
+      </div>
+    </section>
   )
 }
+
