@@ -35,7 +35,7 @@ export default function Checkout() {
   // react-helmet-async's <title> doesn't reliably apply on this page (React 19
   // compatibility issue — confirmed stuck empty in the DOM); set it directly instead.
   useEffect(() => {
-    document.title = `${t('checkout.title')} — MOAR Bar`
+    document.title = `${t('checkout.title')} - MOAR Bar`
   }, [t])
 
   if (items.length === 0 && step !== 'confirmed') {

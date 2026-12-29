@@ -91,7 +91,7 @@
     "joinWaitlist": "Join the waitlist"
   },
   "shop": {
-    "metaTitle": "Shop — MOAR Bar",
+    "metaTitle": "Shop - MOAR Bar",
     "metaDescription": "Shop MOAR caffeinated protein bars. One-time or monthly subscription. Free shipping on orders over 499 kr.",
     "monthlySubscription": "Monthly Subscription",
     "saveRange": "Save 10–20%",
@@ -288,7 +288,7 @@
     "cta": "Read our story"
   },
   "community": {
-    "metaTitle": "Community — MOAR Bar",
+    "metaTitle": "Community - MOAR Bar",
     "metaDescription": "The people who say yes to the second run and the extra set. Tag @moarbars and be in the next photo.",
     "hero": {
       "eyebrow": "Community",
@@ -368,7 +368,7 @@
     }
   },
   "about": {
-    "metaTitle": "Our Story — MOAR Bar",
+    "metaTitle": "Our Story - MOAR Bar",
     "metaDescription": "Three brothers from Sweden, an idea on a boat and seven versions of a recipe. How MOAR came to be.",
     "names": "Tom, Oliver & Charlie",
     "opening": {
@@ -441,7 +441,7 @@
     }
   },
   "contact": {
-    "metaTitle": "Contact — MOAR Bar",
+    "metaTitle": "Contact - MOAR Bar",
     "metaDescription": "Questions about an order, an idea or stocking MOAR? Write to us and one of the three of us answers.",
     "eyebrow": "Contact",
     "titleA": "Say",
@@ -464,7 +464,7 @@
     "faqLink": "FAQ"
   },
   "science": {
-    "metaTitle": "The science — MOAR Bar",
+    "metaTitle": "The science - MOAR Bar",
     "metaDescription": "Why guarana, why caffeine with protein, why 3 PM, and the numbers behind every choice in a MOAR bar.",
     "open": {
       "eyebrow": "The science",
@@ -717,7 +717,7 @@
     "agreeAnd": "and"
   },
   "faq": {
-    "metaTitle": "FAQ — MOAR Bar",
+    "metaTitle": "FAQ - MOAR Bar",
     "metaDescription": "Delivery, subscriptions, returns and what's in the bar. Quick answers before you order MOAR.",
     "eyebrow": "FAQ",
     "titleA": "Questions?",
@@ -960,7 +960,7 @@
     "ingredients": "Milk chocolate with maltitol 25% (sweetener: maltitols; cocoa butter, whole milk powder, cocoa mass, fat reduced cocoa powder, emulsifier: lecithins; flavouring), paste with caramel flavour 25% [humectant: glycerol; maltodextrin, oligofructose (fibre), sweetener: maltitols; coconut oil, skimmed milk powder, water, modified starch, colour: plain caramel; gelling agent: pectins; acidity regulator: calcium lactate; emulsifier: lecithins; natural flavouring, salt, thickener: xanthan gum], hydrolyzed collagen peptides 8.5%, sweetener: maltitols; humectant: glycerol; soya protein 5.5%, soya protein extrudates 5% (soya protein, tapioca starch, salt), milk protein concentrate 4.3%, whey protein concentrate 4.3% (whey protein concentrate, emulsifier: lecithins), rapeseed oil, water, grated coconut, whole milk powder, guarana extract 0.75%, flavourings, thickener: acacia gum; emulsifier: mono- and diglycerides of fatty acids; antioxidant: tocopherol-rich extract. May contain peanuts and nuts. Excessive consumption may produce laxative effects."
   },
   "notFound": {
-    "metaTitle": "Page not found — MOAR Bar",
+    "metaTitle": "Page not found - MOAR Bar",
     "eyebrow": "404",
     "titleA": "Nothing",
     "titleB": "here.",

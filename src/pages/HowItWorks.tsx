@@ -65,8 +65,7 @@ function Opening() {
       <div className="sticky top-0 min-h-[100svh] flex items-center overflow-hidden pt-24 pb-10">
         <div className="page-container w-full grid gap-8 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] items-center">
           <div>
-            <Eyebrow>{t('science.open.eyebrow')}</Eyebrow>
-            <h1 className="mt-4 font-display uppercase leading-[0.92] text-[clamp(2.4rem,7vw,6.4rem)]">
+            <h1 className="font-display uppercase leading-[0.92] text-[clamp(2.4rem,7vw,6.4rem)]">
               {t('science.open.titleA')} <span className="text-accent">{t('science.open.titleB')}</span>
             </h1>
             <p className="mt-6 max-w-[46ch] text-lg leading-relaxed text-fg/85">{t('science.open.body')}</p>

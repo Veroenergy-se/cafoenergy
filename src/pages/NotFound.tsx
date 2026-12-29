@@ -13,8 +13,7 @@ export default function NotFound() {
       </Helmet>
       <section data-tone="cream" className="text-fg min-h-[85vh] grid items-center pt-32 pb-20">
         <div className="page-container">
-          <p className="font-accent text-xs uppercase tracking-[0.2em] font-semibold text-accent">{t('notFound.eyebrow')}</p>
-          <h1 className="mt-5 font-display uppercase leading-[0.9] text-[clamp(2.4rem,10vw,10rem)]">
+          <h1 className="font-display uppercase leading-[0.9] text-[clamp(2.4rem,10vw,10rem)]">
             {t('notFound.titleA')} <span className="text-accent">{t('notFound.titleB')}</span>
           </h1>
           <p className="mt-8 max-w-[40ch] font-accent text-[clamp(16px,1.5vw,20px)] leading-relaxed">{t('notFound.body')}</p>

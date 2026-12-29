@@ -52,8 +52,7 @@ function Storm() {
   return (
     <section data-tone="cream" className="text-fg relative min-h-[110vh] grid place-items-center overflow-hidden pt-28 pb-20">
       <div className="relative z-[5] text-center px-6">
-        <Eyebrow>{t('community.hero.eyebrow')}</Eyebrow>
-        <h1 className="mt-5 font-display uppercase leading-[0.9] text-[clamp(3.2rem,13vw,13rem)]">
+        <h1 className="font-display uppercase leading-[0.9] text-[clamp(3.2rem,13vw,13rem)]">
           {t('community.hero.titleA')}<br /><span className="text-accent">{t('community.hero.titleB')}</span>
         </h1>
         <p className="mt-7 mx-auto max-w-[30ch] font-accent text-[clamp(16px,1.6vw,20px)] leading-snug">{t('community.hero.body')}</p>

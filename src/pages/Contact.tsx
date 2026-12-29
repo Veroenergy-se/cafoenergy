@@ -36,8 +36,7 @@ export default function Contact() {
 
       <section data-tone="cream" className="text-fg pt-36 pb-20 lg:pt-44 lg:pb-28">
         <div className="page-container">
-          <p className="font-accent text-xs uppercase tracking-[0.2em] font-semibold text-accent">{t('contact.eyebrow')}</p>
-          <h1 className="mt-5 font-display uppercase leading-[0.9] text-[clamp(3.4rem,13vw,12rem)]">
+          <h1 className="font-display uppercase leading-[0.9] text-[clamp(3.4rem,13vw,12rem)]">
             {t('contact.titleA')} <span className="text-accent">{t('contact.titleB')}</span>
           </h1>
           <p className="mt-8 max-w-[44ch] font-accent text-[clamp(16px,1.5vw,20px)] leading-relaxed">{t('contact.lede')}</p>

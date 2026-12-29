@@ -91,7 +91,7 @@
     "joinWaitlist": "Gå med i väntelistan"
   },
   "shop": {
-    "metaTitle": "Handla — MOAR Bar",
+    "metaTitle": "Handla - MOAR Bar",
     "metaDescription": "Handla MOAR koffeinproteinbarer. Engångsköp eller månadsprenumeration. Fri frakt på beställningar över 499 kr.",
     "monthlySubscription": "Månadsprenumeration",
     "saveRange": "Spara 10–20%",
@@ -288,7 +288,7 @@
     "cta": "Läs vår berättelse"
   },
   "community": {
-    "metaTitle": "Community — MOAR Bar",
+    "metaTitle": "Community - MOAR Bar",
     "metaDescription": "De som säger ja till åket till och setet till. Tagga @moarbars och hamna på nästa bild.",
     "hero": {
       "eyebrow": "Community",
@@ -368,7 +368,7 @@
     }
   },
   "about": {
-    "metaTitle": "Vår berättelse — MOAR Bar",
+    "metaTitle": "Vår berättelse - MOAR Bar",
     "metaDescription": "Tre bröder från Sverige, en idé på en båt och sju versioner av ett recept. Så blev MOAR till.",
     "names": "Tom, Oliver & Charlie",
     "opening": {
@@ -441,7 +441,7 @@
     }
   },
   "contact": {
-    "metaTitle": "Kontakt — MOAR Bar",
+    "metaTitle": "Kontakt - MOAR Bar",
     "metaDescription": "Frågor om en beställning, en idé eller vill du sälja MOAR? Skriv till oss så svarar någon av oss tre.",
     "eyebrow": "Kontakt",
     "titleA": "Säg",
@@ -464,7 +464,7 @@
     "faqLink": "vanliga frågor"
   },
   "science": {
-    "metaTitle": "Vetenskapen — MOAR Bar",
+    "metaTitle": "Vetenskapen - MOAR Bar",
     "metaDescription": "Varför guarana, varför koffein med protein, varför kl. 15 och siffrorna bakom varje val i en MOAR-bar.",
     "open": {
       "eyebrow": "Vetenskapen",
@@ -512,7 +512,7 @@
       "tableTitle": "Kicken från det ena. Mellanmålet från det andra.",
       "cols": [
         "Kaffe",
-        "Protein\u00adbar",
+        "Protein­bar",
         "MOAR"
       ],
       "rows": {
@@ -717,7 +717,7 @@
     "agreeAnd": "och vår"
   },
   "faq": {
-    "metaTitle": "Vanliga frågor — MOAR Bar",
+    "metaTitle": "Vanliga frågor - MOAR Bar",
     "metaDescription": "Leverans, prenumeration, returer och vad som finns i baren. Snabba svar innan du beställer MOAR.",
     "eyebrow": "Vanliga frågor",
     "titleA": "Frågor?",
@@ -960,7 +960,7 @@
     "ingredients": "Mjölkchoklad med maltitol 25 % (sötningsmedel: maltitoler; kakaosmör, helmjölkspulver, kakaomassa, fettreducerat kakaopulver, emulgeringsmedel: lecitiner; arom), kräm med kolasmak 25 % [fuktighetsbevarande medel: glycerol; maltodextrin, oligofruktos (fiber), sötningsmedel: maltitoler; kokosolja, skummjölkspulver, vatten, modifierad stärkelse, färgämne: sockerkulör; geleringsmedel: pektiner; surhetsreglerande medel: kalciumlaktat; emulgeringsmedel: lecitiner; naturlig arom, salt, förtjockningsmedel: xantangummi], hydrolyserade kollagenpeptider 8,5 %, sötningsmedel: maltitoler; fuktighetsbevarande medel: glycerol; sojaprotein 5,5 %, extruderat sojaprotein 5 % (sojaprotein, tapiokastärkelse, salt), mjölkproteinkoncentrat 4,3 %, vassleproteinkoncentrat 4,3 % (vassleproteinkoncentrat, emulgeringsmedel: lecitiner), rapsolja, vatten, riven kokos, helmjölkspulver, guaranaextrakt 0,75 %, aromer, förtjockningsmedel: akaciagummi; emulgeringsmedel: mono- och diglycerider av fettsyror; antioxidationsmedel: tokoferolrikt extrakt. Kan innehålla jordnötter och nötter. Överdriven konsumtion kan ha laxerande effekt."
   },
   "notFound": {
-    "metaTitle": "Sidan finns inte — MOAR Bar",
+    "metaTitle": "Sidan finns inte - MOAR Bar",
     "eyebrow": "404",
     "titleA": "Inget",
     "titleB": "här.",

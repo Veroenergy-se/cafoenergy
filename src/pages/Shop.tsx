@@ -102,8 +102,7 @@ function ShopHero() {
   return (
     <section data-tone="cream" className="text-fg pt-28 sm:pt-32 overflow-hidden">
       <div className="page-container">
-        <p className="font-accent text-xs uppercase tracking-[0.2em] font-semibold text-accent">{t('shopPage.eyebrow')}</p>
-        <h1 className="mt-4 font-display uppercase leading-[0.95] text-[clamp(1.55rem,5vw,4.4rem)] break-words max-w-[18ch]">
+        <h1 className="font-display uppercase leading-[0.95] text-[clamp(1.55rem,5vw,4.4rem)] break-words max-w-[18ch]">
           {t('shopPage.titleA')} <span className="text-accent">{t('shopPage.titleB')}</span>
         </h1>
         <p className="mt-5 max-w-[52ch] text-lg leading-relaxed text-fg/80">{t('shopPage.lede')}</p>

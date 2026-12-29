@@ -69,8 +69,7 @@ export default function FAQ() {
 
       <section data-tone="cream" className="text-fg pt-36 pb-16 lg:pt-44 lg:pb-20">
         <div className="page-container">
-          <p className="font-accent text-xs uppercase tracking-[0.2em] font-semibold text-accent">{t('faq.eyebrow')}</p>
-          <h1 className="mt-5 font-display uppercase leading-[0.9] text-[clamp(1.7rem,7.6vw,8.4rem)]">
+          <h1 className="font-display uppercase leading-[0.9] text-[clamp(1.7rem,7.6vw,8.4rem)]">
             {t('faq.titleA')}<br /><span className="text-accent">{t('faq.titleB')}</span>
           </h1>
           <p className="mt-8 max-w-[40ch] font-accent text-[clamp(16px,1.5vw,20px)] leading-relaxed">
