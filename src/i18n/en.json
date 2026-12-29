@@ -8,7 +8,7 @@
     "getEnergized": "Get Energized",
     "freeShipping": "Free shipping on orders over {{amount}}",
     "bar": "The bar",
-    "science": "The science",
+    "science": "The Science",
     "joinWaitlist": "Join waitlist"
   },
   "hero": {
@@ -657,11 +657,11 @@
     "lineB": "More focus.",
     "backToTop": "Back to top",
     "legal": "Legal",
-    "terms": "Terms of purchase",
-    "shipping": "Shipping & returns",
-    "cookies": "Cookie policy",
+    "terms": "Terms of Purchase",
+    "shipping": "Shipping & Returns",
+    "cookies": "Cookie Policy",
     "orgNumber": "Org. no.",
-    "manageSubscription": "Manage subscription"
+    "manageSubscription": "Manage Subscription"
   },
   "cart": {
     "title": "Your cart",
