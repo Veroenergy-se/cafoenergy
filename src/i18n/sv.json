@@ -459,10 +459,12 @@
     "messagePh": "Vad vill du säga?",
     "send": "Skicka meddelande",
     "sentTitle": "Tack!",
-    "sentBody": "Ditt mejlprogram borde ha öppnats med meddelandet. Skicka det så återkommer vi.",
+    "sentBody": "Vi har fått ditt meddelande och återkommer snart.",
     "follow": "Följ med",
     "faqLine": "Snabb fråga? Den kanske redan finns bland",
-    "faqLink": "vanliga frågor"
+    "faqLink": "vanliga frågor",
+    "sending": "Skickar...",
+    "sendError": "Något gick fel. Mejla oss gärna direkt på {{email}} istället."
   },
   "science": {
     "metaTitle": "Vetenskapen - MOAR Bar",

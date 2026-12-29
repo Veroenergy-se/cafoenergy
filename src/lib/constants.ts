@@ -5,6 +5,9 @@ export const SITE = {
   company: { name: 'MOAR Focus AB', orgNumber: '559604-9105', address: 'Götavägen 18, 182 61 Djursholm, Sweden' },
   domain: 'moarbar.se',
   email: 'thomaswiseman1@hotmail.com',
+  // Web3Forms delivers the contact form straight to `email` above. This key
+  // is meant to be public: it only lets someone submit to that inbox.
+  web3formsAccessKey: '9a285200-777e-4922-8385-8d98aef188b6',
   ga4Id: 'G-JWFPL9ZW9R',
   social: {
     instagram: 'https://www.instagram.com/moarbars',

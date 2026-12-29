@@ -4,22 +4,37 @@ import { Helmet } from 'react-helmet-async'
 import { useTranslation } from 'react-i18next'
 import { SITE } from '@/lib/constants'
 
-// Contact: a big email link, a short form that opens the visitor's email app, and socials.
+// Contact: a big email link, a short form that sends straight to our inbox via Web3Forms, and socials.
 
 const field =
   'w-full bg-transparent border-[3px] border-fg px-4 py-3.5 font-accent text-base text-fg placeholder:text-fg/40 focus:outline-none focus:border-accent transition-colors'
 
 export default function Contact() {
   const { t } = useTranslation()
-  const [submitted, setSubmitted] = useState(false)
+  const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle')
 
-  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault()
     const data = new FormData(e.currentTarget)
-    const subject = 'Contact from MOAR Bar website'
-    const body = `Name: ${data.get('name')}\nEmail: ${data.get('email')}\n\n${data.get('message')}`
-    window.location.href = `mailto:${SITE.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
-    setSubmitted(true)
+    setStatus('loading')
+
+    try {
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          access_key: SITE.web3formsAccessKey,
+          subject: 'Contact from MOAR Bar website',
+          name: data.get('name'),
+          email: data.get('email'),
+          message: data.get('message'),
+        }),
+      })
+      const result = await res.json()
+      setStatus(result.success ? 'success' : 'error')
+    } catch {
+      setStatus('error')
+    }
   }
 
   const socials = [
@@ -76,7 +91,7 @@ export default function Contact() {
             </p>
           </div>
 
-          {submitted ? (
+          {status === 'success' ? (
             <div className="border-[3px] border-fg p-10 self-start">
               <p className="font-display uppercase text-accent text-[clamp(2rem,4vw,3.4rem)] leading-none">{t('contact.sentTitle')}</p>
               <p className="mt-5 font-accent text-[17px] leading-relaxed max-w-[40ch]">{t('contact.sentBody')}</p>
@@ -97,10 +112,16 @@ export default function Contact() {
               </label>
               <button
                 type="submit"
-                className="justify-self-start bg-caforange text-brown px-7 py-5 font-accent text-sm uppercase tracking-[0.14em] font-semibold hover:-translate-y-0.5 transition-transform"
+                disabled={status === 'loading'}
+                className="justify-self-start bg-caforange text-brown px-7 py-5 font-accent text-sm uppercase tracking-[0.14em] font-semibold hover:-translate-y-0.5 transition-transform disabled:opacity-50"
               >
-                {t('contact.send')} →
+                {status === 'loading' ? t('contact.sending') : <>{t('contact.send')} →</>}
               </button>
+              {status === 'error' && (
+                <p className="font-accent text-sm text-red-600">
+                  {t('contact.sendError', { email: SITE.email })}
+                </p>
+              )}
             </form>
           )}
         </div>
