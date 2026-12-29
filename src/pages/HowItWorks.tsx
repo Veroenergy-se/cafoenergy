@@ -219,41 +219,6 @@ function Combo() {
   )
 }
 
-// ---------- 4 · Why 3 PM ----------
-function WhyThreePM() {
-  const { t } = useTranslation()
-  const times = t('science.fit.times', { returnObjects: true }) as string[]
-  const steps = [
-    { time: times[0], mg: '90 mg', pct: 100 },
-    { time: times[1], mg: '~52 mg', pct: 57 },
-    { time: times[2], mg: '~30 mg', pct: 33 },
-  ]
-  return (
-    <section data-tone="cream" className="text-fg py-24 lg:py-32">
-      <div className="page-container">
-        <Eyebrow>{t('science.fit.eyebrow')}</Eyebrow>
-        <Title a={t('science.fit.titleA')} b={t('science.fit.titleB')} />
-        <p className="mt-6 max-w-[46ch] text-lg leading-relaxed text-fg/85">{t('science.fit.body')}</p>
-        <div className="mt-12 grid gap-4 max-w-[900px]">
-          {steps.map((s, i) => (
-            <div key={s.time} className="grid grid-cols-[62px_minmax(0,1fr)_72px] sm:grid-cols-[90px_minmax(0,1fr)_90px] gap-3 sm:gap-4 items-center">
-              <b className="font-display text-[clamp(1.05rem,2.2vw,1.8rem)] leading-none">{s.time}</b>
-              <span className="relative h-8 border-[3px] border-fg">
-                <Grow pct={s.pct} delay={0.3 + i * 0.5} className="absolute inset-y-0 left-0 bg-accent" />
-              </span>
-              <em className="not-italic text-right font-display text-[clamp(.95rem,1.8vw,1.4rem)] leading-none">{s.mg}</em>
-            </div>
-          ))}
-        </div>
-        <p className="mt-9 max-w-[22ch] font-display uppercase leading-[1.05] text-[clamp(1.4rem,3vw,2.4rem)]">
-          {t('science.fit.bigA')} <span className="text-accent">{t('science.fit.bigB')}</span>
-        </p>
-        <p className="mt-5 max-w-[70ch] text-[13px] text-fg/65">{t('science.fit.note')}</p>
-      </div>
-    </section>
-  )
-}
-
 // ---------- 5 · The numbers behind our choices ----------
 function Choices() {
   const { t } = useTranslation()
@@ -372,7 +337,7 @@ function Asked() {
         <h2 className="mt-4 font-display uppercase leading-[0.95] text-[clamp(2rem,5.2vw,4.6rem)]">{t('science.asked.title')}</h2>
         <div className="mt-12 border-t-[3px] border-fg">
           {items.map((it, i) => (
-            <details key={it.q} open={i === 0} className="group border-b border-fg/25">
+            <details key={it.q} name="science-faq" open={i === 0} className="group border-b border-fg/25">
               <summary className="cursor-pointer list-none flex justify-between gap-4 py-5 font-display uppercase leading-tight text-[clamp(1rem,2.1vw,1.6rem)] [&::-webkit-details-marker]:hidden">
                 {it.q}
                 <span className="text-accent group-open:hidden">+</span>
@@ -415,7 +380,6 @@ export default function HowItWorks() {
       <Opening />
       <WhyGuarana />
       <Combo />
-      <WhyThreePM />
       <Choices />
       <HowMuch />
       <Asked />

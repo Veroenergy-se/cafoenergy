@@ -352,7 +352,7 @@
     "founders": {
       "titleA": "It started with",
       "titleB": "three brothers.",
-      "body": "Before there was a bar, there were three of us who never wanted to call it a day. Everyone after that is the community.",
+      "body": "We were three before there was a bar. Now we're hundreds. Join the community of people who want to give a little bit more.",
       "link": "Read our story",
       "stamp": "The first three",
       "alt": "The three MOAR founders"
@@ -374,21 +374,21 @@
     "opening": {
       "titleA": "We never planned to",
       "titleB": "make a bar.",
-      "body": "We just wanted to get through the afternoon without a coffee in one hand and a snack in the other. Then we couldn't stop thinking about it.",
+      "body": "We never understood why there was nothing for the moments you actually needed to focus — studying, working, training. It was always a trade-off: caffeine or food, convenience or something good for you. So we started asking why not put it all in one bar.",
       "alt": "The three of us"
     },
     "chapters": [
       {
         "label": "Every afternoon",
-        "titleA": "Coffee. Snack.",
-        "titleB": "Every day.",
-        "body": "As students our afternoons looked the same: a coffee, then something to eat, then another coffee. Two things, two queues, every single day."
+        "titleA": "Energy drink. Snack.",
+        "titleB": "Every single day.",
+        "body": "As students, our afternoons looked the same: an energy drink, then something to eat, then another energy drink to get through the evening. Two separate things, doing two separate jobs, every single day."
       },
       {
         "label": "One summer",
         "titleA": "One summer,",
-        "titleB": "on a boat.",
-        "body": "The idea came on a boat ride one summer. We got talking about our afternoons, the coffee and the snack, and someone asked: why can't they be one thing? We haven't stopped talking about it since."
+        "titleB": "on the course.",
+        "body": "The idea actually came on a golf course. Between holes, Oliver just blurted it out — energy drink in one hand, snack in the other — \"why don't we just put these in the same thing?\" We told him it was a terrible idea for about a week. Then we couldn't stop talking about it."
       },
       {
         "label": "Seven versions",
@@ -413,8 +413,8 @@
           "body": "If we wouldn't eat it on a day off, it wasn't ready."
         },
         {
-          "title": "One bar, not two things.",
-          "body": "The kick and the snack in one wrapper, or no bar at all."
+          "title": "It has to give you a kick.",
+          "body": "A real dose of caffeine, every time — not a flavour, not a vibe. If it doesn't wake you up a little, it isn't done."
         },
         {
           "title": "Nothing we can't explain.",
@@ -426,9 +426,9 @@
       "eyebrow": "A note from us",
       "lines": [
         "Hi,",
-        "We're three brothers from Sweden. We made MOAR because we wanted it ourselves, and nothing on the shelf did the job.",
-        "We pack and send every box ourselves. If something's not right, write to us and one of us will answer.",
-        "Thanks for being here this early."
+        "We're three brothers from Stockholm, Sweden. We made MOAR because it's something we needed ourselves — through studying, working, competing and the days that don't leave room for all three.",
+        "We pack every box ourselves. If something's not right, or you just want to say hi, write to us and one of us will answer personally.",
+        "We see every one of you, and we're grateful you're here this early. Thank you for joining us on this journey."
       ]
     },
     "launch": {
@@ -438,7 +438,8 @@
       "body": "The first boxes go out on launch day. The next chapter is the one we write with you.",
       "shop": "Pre-order a box",
       "waitlist": "Or join the waitlist"
-    }
+    },
+    "firstBarCaption": "The first MOAR bar"
   },
   "contact": {
     "metaTitle": "Contact - MOAR Bar",
@@ -495,7 +496,7 @@
           "stat": "1",
           "unit": "plant",
           "title": "The gentle reputation",
-          "body": "In the seed, guarana's caffeine sits alongside tannins, which is often given as the reason it feels smoother. Research on that is still mixed, so we'll just say: try it."
+          "body": "Guarana's caffeine occurs naturally in the seed — it isn't a synthetic extract like in a lot of energy drinks. It also sits alongside tannins, often given as the reason it feels smoother, though the research on that part is still mixed."
         }
       ]
     },
@@ -524,20 +525,6 @@
       "yes": "Yes",
       "no": "No",
       "note": "A filter coffee (about 200 ml) and a typical 55 g protein bar; values are typical and vary by brand. Protein contributes to the maintenance of muscle mass."
-    },
-    "fit": {
-      "eyebrow": "Why 3 PM?",
-      "titleA": "Eat it at three.",
-      "titleB": "Sleep at eleven.",
-      "body": "Your body clears about half of the caffeine every five hours or so. Have the bar mid-afternoon and most of it is gone by bedtime.",
-      "times": [
-        "3 PM",
-        "7 PM",
-        "11 PM"
-      ],
-      "bigA": "By bedtime,",
-      "bigB": "two thirds of it is gone.",
-      "note": "Based on one 90 mg bar and a typical half-life of about 5 hours; it varies between people. If you're sensitive to caffeine, have it earlier in the day."
     },
     "choices": {
       "eyebrow": "The numbers behind our choices",
@@ -598,14 +585,14 @@
     },
     "much": {
       "eyebrow": "How much is too much?",
-      "titleA": "Less than",
-      "titleB": "you'd think.",
-      "body": "One bar has about the same caffeine as one cup of coffee. Count it like one.",
+      "titleA": "A real dose.",
+      "titleB": "Not a bonus cup.",
+      "body": "90 mg is a genuine cup of coffee's worth — we're not going to pretend it's nothing. It just means the bar counts as one of your coffees for the day, not an extra one stacked on top.",
       "bar": "MOAR bar",
       "cup": "Cup of coffee",
       "scaleLabel": "Two coffees and one MOAR bar fill 270 of the 400 mg a day considered safe for healthy adults",
       "scaleEnd": "400 mg a day",
-      "caption": "Two coffees and a MOAR bar is 270 mg. The EU food safety authority considers up to 400 mg a day fine for healthy adults.",
+      "caption": "Two coffees and a MOAR bar add up to 270 mg. The EU food safety authority considers up to 400 mg a day fine for healthy adults — so swap one coffee for the bar instead of adding it in.",
       "fine": "Not recommended for children or pregnant women."
     },
     "asked": {

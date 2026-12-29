@@ -352,7 +352,7 @@
     "founders": {
       "titleA": "Det började med",
       "titleB": "tre bröder.",
-      "body": "Innan det fanns en bar fanns vi tre, som aldrig ville runda av dagen. Alla som kommit efter det är vår community.",
+      "body": "Vi var tre innan det fanns en bar. Nu är vi hundratals. Bli en del av communityt för dem som vill ge lite mer.",
       "link": "Läs vår historia",
       "stamp": "De första tre",
       "alt": "De tre grundarna av MOAR"
@@ -374,21 +374,21 @@
     "opening": {
       "titleA": "Vi tänkte aldrig",
       "titleB": "göra en bar.",
-      "body": "Vi ville bara ta oss igenom eftermiddagen utan en kaffe i ena handen och ett mellanmål i den andra. Sen kunde vi inte sluta tänka på det.",
+      "body": "Vi förstod aldrig varför det inte fanns något för de stunder man faktiskt behövde fokusera – plugga, jobba, träna. Det var alltid en kompromiss: koffein eller mat, enkelt eller nyttigt. Så vi började fråga oss varför inte lägga allt i en enda bar.",
       "alt": "Vi tre"
     },
     "chapters": [
       {
         "label": "Varje eftermiddag",
-        "titleA": "Kaffe. Mellanmål.",
+        "titleA": "Energidryck. Mellanmål.",
         "titleB": "Varje dag.",
-        "body": "Som studenter såg våra eftermiddagar likadana ut: en kaffe, sen något att äta, sen en kaffe till. Två saker, två köer, varje dag."
+        "body": "Som studenter såg våra eftermiddagar likadana ut: en energidryck, sen något att äta, sen ytterligare en energidryck för att ta sig igenom kvällen. Två separata saker som gjorde två separata jobb, varje dag."
       },
       {
         "label": "En sommar",
         "titleA": "En sommar,",
-        "titleB": "på en båt.",
-        "body": "Idén kom på en båttur en sommar. Vi pratade om våra eftermiddagar, kaffet och mellanmålet, och någon frågade: varför kan de inte vara en sak? Vi har inte slutat prata om det sen dess."
+        "titleB": "på golfbanan.",
+        "body": "Idén kom faktiskt på en golfbana. Mellan två hål sa Oliver det bara rakt ut – energidryck i ena handen, mellanmål i den andra – \"varför lägger vi inte bara ihop de här?\" Vi sa att det var en hemsk idé i ungefär en vecka. Sen kunde vi inte sluta prata om det."
       },
       {
         "label": "Sju versioner",
@@ -413,8 +413,8 @@
           "body": "Om vi inte skulle äta den en ledig dag var den inte klar."
         },
         {
-          "title": "En bar, inte två saker.",
-          "body": "Kicken och mellanmålet i samma förpackning, annars ingen bar alls."
+          "title": "Den ska ge dig en kick.",
+          "body": "En riktig dos koffein, varje gång – ingen smaksättning, ingen känsla. Om den inte väcker dig lite är den inte klar."
         },
         {
           "title": "Inget vi inte kan förklara.",
@@ -426,9 +426,9 @@
       "eyebrow": "Ett meddelande från oss",
       "lines": [
         "Hej,",
-        "Vi är tre bröder från Sverige. Vi gjorde MOAR för att vi ville ha den själva, och inget i hyllan gjorde jobbet.",
-        "Vi packar och skickar varje box själva. Om något inte stämmer, skriv till oss så svarar någon av oss.",
-        "Tack för att du är här så tidigt."
+        "Vi är tre bröder från Stockholm, Sverige. Vi gjorde MOAR för att det är något vi själva behövde – genom att plugga, jobba, tävla och de dagar som inte lämnar plats för alla tre.",
+        "Vi packar varje box själva. Om något inte stämmer, eller du bara vill säga hej, skriv till oss så svarar någon av oss personligen.",
+        "Vi ser var och en av er, och vi är tacksamma att ni är här så tidigt. Tack för att ni följer med oss på den här resan."
       ]
     },
     "launch": {
@@ -438,7 +438,8 @@
       "body": "De första boxarna skickas på lanseringsdagen. Nästa kapitel skriver vi tillsammans med dig.",
       "shop": "Förbeställ en box",
       "waitlist": "Eller gå med i väntelistan"
-    }
+    },
+    "firstBarCaption": "Den första MOAR-baren"
   },
   "contact": {
     "metaTitle": "Kontakt - MOAR Bar",
@@ -495,7 +496,7 @@
           "stat": "1",
           "unit": "växt",
           "title": "Det milda ryktet",
-          "body": "I fröet sitter guaranans koffein tillsammans med tanniner, vilket ofta anges som anledningen till att det känns mjukare. Forskningen är inte entydig, så vi säger bara: testa."
+          "body": "Guaranans koffein finns naturligt i fröet – det är inget syntetiskt extrakt som i många energidrycker. Det sitter dessutom tillsammans med tanniner, vilket ofta anges som anledningen till att det känns mjukare, även om forskningen kring den delen inte är entydig."
         }
       ]
     },
@@ -524,20 +525,6 @@
       "yes": "Ja",
       "no": "Nej",
       "note": "En kopp bryggkaffe (cirka 200 ml) och en vanlig proteinbar på 55 g; värdena är typiska och varierar mellan märken. Protein bidrar till att bibehålla muskelmassan."
-    },
-    "fit": {
-      "eyebrow": "Varför kl. 15?",
-      "titleA": "Ät den kl. 15.",
-      "titleB": "Sov kl. 23.",
-      "body": "Kroppen gör sig av med ungefär hälften av koffeinet var femte timme. Ät baren mitt på eftermiddagen så är det mesta borta vid läggdags.",
-      "times": [
-        "15:00",
-        "19:00",
-        "23:00"
-      ],
-      "bigA": "Vid läggdags",
-      "bigB": "är två tredjedelar borta.",
-      "note": "Utgår från en bar med 90 mg och en typisk halveringstid på cirka 5 timmar; det varierar mellan personer. Är du känslig för koffein, ät den tidigare på dagen."
     },
     "choices": {
       "eyebrow": "Siffrorna bakom våra val",
@@ -598,14 +585,14 @@
     },
     "much": {
       "eyebrow": "Hur mycket är för mycket?",
-      "titleA": "Mindre än",
-      "titleB": "du tror.",
-      "body": "En bar innehåller ungefär lika mycket koffein som en kopp kaffe. Räkna den som en.",
+      "titleA": "En riktig dos.",
+      "titleB": "Ingen bonuskopp.",
+      "body": "90 mg är en hel kopp kaffe värt koffein – vi låtsas inte att det är noll. Det betyder bara att baren räknas som en av dagens kaffe, inte en extra ovanpå.",
       "bar": "MOAR-bar",
       "cup": "Kopp kaffe",
       "scaleLabel": "Två kaffe och en MOAR-bar fyller 270 av de 400 mg per dag som anses säkra för friska vuxna",
       "scaleEnd": "400 mg per dag",
-      "caption": "Två kaffe och en MOAR-bar blir 270 mg. EU:s livsmedelssäkerhetsmyndighet bedömer upp till 400 mg per dag som okej för friska vuxna.",
+      "caption": "Två kaffe och en MOAR-bar blir 270 mg. EU:s livsmedelssäkerhetsmyndighet bedömer upp till 400 mg per dag som okej för friska vuxna – byt ut ett kaffe mot baren istället för att lägga till den.",
       "fine": "Rekommenderas inte för barn eller gravida."
     },
     "asked": {

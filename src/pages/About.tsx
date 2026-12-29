@@ -54,23 +54,29 @@ function Visual({ i }: { i: number }) {
   if (i === 2) {
     const versions = 7
     return (
-      <div className="mt-8 flex flex-wrap gap-2.5" aria-label={t('about.versions', { count: versions })}>
-        {Array.from({ length: versions }, (_, v) => {
-          const last = v === versions - 1
-          return (
-            <motion.span
-              key={v}
-              className={`font-display text-[13px] px-3 py-3 border-[3px] ${last ? 'bg-accent border-accent text-brown' : 'border-fg opacity-35 line-through'}`}
-              initial={{ opacity: 0, y: 12 }}
-              whileInView={{ opacity: last ? 1 : 0.35, y: 0 }}
-              viewport={{ once: true, margin: '-60px' }}
-              transition={{ duration: 0.4, delay: v * 0.12, ease }}
-            >
-              V{v + 1}
-            </motion.span>
-          )
-        })}
-      </div>
+      <>
+        <div className="mt-8 flex flex-wrap gap-2.5" aria-label={t('about.versions', { count: versions })}>
+          {Array.from({ length: versions }, (_, v) => {
+            const last = v === versions - 1
+            return (
+              <motion.span
+                key={v}
+                className={`font-display text-[13px] px-3 py-3 border-[3px] ${last ? 'bg-accent border-accent text-brown' : 'border-fg opacity-35 line-through'}`}
+                initial={{ opacity: 0, y: 12 }}
+                whileInView={{ opacity: last ? 1 : 0.35, y: 0 }}
+                viewport={{ once: true, margin: '-60px' }}
+                transition={{ duration: 0.4, delay: v * 0.12, ease }}
+              >
+                V{v + 1}
+              </motion.span>
+            )
+          })}
+        </div>
+        <figure className="mt-8 max-w-[260px]">
+          <img src="/images/first-moarbar.webp" alt="" loading="lazy" className="w-full aspect-[3/4] object-cover rotate-1" />
+          <figcaption className="mt-3 font-accent text-xs uppercase tracking-[0.14em] font-semibold text-fg/70">{t('about.firstBarCaption')}</figcaption>
+        </figure>
+      </>
     )
   }
   if (i === 3) {
@@ -189,7 +195,7 @@ function Note() {
           {lines.map((l) => (
             <p key={l} className="font-accent text-[clamp(17px,1.5vw,20px)] leading-[1.65] mb-[18px]">{l}</p>
           ))}
-          <p className="mt-8 font-display uppercase text-caforange text-[clamp(1.1rem,2.2vw,1.8rem)] leading-tight">— {t('about.names')}</p>
+          <p className="mt-8 font-display uppercase text-caforange text-[clamp(1.1rem,2.2vw,1.8rem)] leading-tight">- {t('about.names')}</p>
         </motion.div>
       </div>
     </section>

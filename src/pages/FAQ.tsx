@@ -12,12 +12,11 @@ type Group = { title: string; items: Item[] }
 
 const TONES = ['cream', 'brown', 'orange'] as const
 
-function Question({ q, a }: Item) {
-  const [open, setOpen] = useState(false)
+function Question({ q, a, open, onToggle }: Item & { open: boolean; onToggle: () => void }) {
   return (
     <div className="border-b-[1.5px] border-fg/25">
       <button
-        onClick={() => setOpen(!open)}
+        onClick={onToggle}
         aria-expanded={open}
         className="w-full flex items-center justify-between gap-6 py-5 md:py-6 text-left group"
       >
@@ -50,6 +49,7 @@ export default function FAQ() {
   const { t } = useTranslation()
   const threshold = `${SITE.freeShippingThreshold.sek} kr`
   const groups = t('faq.groups', { returnObjects: true, threshold }) as Group[]
+  const [openQ, setOpenQ] = useState<string | null>(null)
 
   const structuredData = {
     '@context': 'https://schema.org',
@@ -88,7 +88,14 @@ export default function FAQ() {
               <h2 className="mt-3 font-display uppercase leading-[0.95] text-[clamp(1.4rem,3vw,2.6rem)]">{g.title}</h2>
             </div>
             <div className="border-t-[3px] border-fg">
-              {g.items.map((it) => <Question key={it.q} {...it} />)}
+              {g.items.map((it) => (
+                <Question
+                  key={it.q}
+                  {...it}
+                  open={openQ === it.q}
+                  onToggle={() => setOpenQ(openQ === it.q ? null : it.q)}
+                />
+              ))}
             </div>
           </div>
         </section>
