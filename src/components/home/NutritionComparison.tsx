@@ -143,7 +143,7 @@ export default function NutritionComparison() {
   return (
     <section data-tone="brown" className="text-fg py-20 lg:py-28">
       <div className="page-container">
-        <div className="max-w-5xl mx-auto">
+        <div>
           <p className="font-accent text-xs uppercase tracking-[0.2em] font-semibold text-accent">{t('nutrition.eyebrow')}</p>
           <h2 className="mt-3 font-display uppercase text-3xl sm:text-4xl lg:text-5xl leading-[0.95]">{t('nutrition.winsTitle')}</h2>
 

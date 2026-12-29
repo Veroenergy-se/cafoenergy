@@ -23,6 +23,9 @@ export default function MoarLogo({ className = '' }: Props) {
         maskRepeat: 'no-repeat',
         WebkitMaskPosition: 'center',
         maskPosition: 'center',
+        // The italic slant makes the mark read as right-heavy even though its
+        // bounding box is centered; nudge it left to balance it optically.
+        transform: 'translateX(-1.5%)',
       }}
     />
   )
