@@ -42,7 +42,7 @@
     "cta": "Gå med",
     "success": "DU ÄR MED PÅ LISTAN.",
     "successSub": "Vi hör av oss snart.",
-    "error": "Något gick fel — försök igen.",
+    "error": "Något gick fel - försök igen.",
     "eyebrow": "Gå med i väntelistan",
     "titleA": "Bli först",
     "titleB": "när den släpps.",
@@ -58,12 +58,12 @@
   "waitlistPopup": {
     "eyebrow": "KOMMER SNART",
     "title": "GÅ MED I VÄNTELISTAN",
-    "subtitle": "Var först att veta när vi lanserar — inget skräppost, bara beskedet när det händer.",
+    "subtitle": "Var först att veta när vi lanserar - inget skräppost, bara beskedet när det händer.",
     "placeholder": "din@mejl.se",
     "cta": "GÅ MED",
     "success": "DU ÄR MED PÅ LISTAN.",
     "successSub": "Vi hör av oss snart.",
-    "error": "Något gick fel — försök igen.",
+    "error": "Något gick fel - försök igen.",
     "dismiss": "Nej tack",
     "close": "Stäng"
   },
@@ -109,9 +109,9 @@
     "customPickAmount": "4+ boxar · välj valfritt antal",
     "benefit1": "Levereras månadsvis, samma datum",
     "benefit2": "Ändra antal innan leverans",
-    "benefit3": "Avsluta när som helst — inga avgifter",
+    "benefit3": "Avsluta när som helst - inga avgifter",
     "benefit4": "Fri frakt på alla beställningar",
-    "subscribeCta": "Prenumerera & spara {{discount}}% — {{price}}/månad",
+    "subscribeCta": "Prenumerera & spara {{discount}}% - {{price}}/månad",
     "eachBoxContains": "Varje box innehåller",
     "twelveBars": "12 barer",
     "shipsNote": "Skickas inom 2–3 arbetsdagar · Fri frakt över 499 kr",
@@ -131,7 +131,7 @@
     "starterPitch": "Första gången med MOAR? Här börjar du.",
     "familyPitch": "En hel månads barer, lägsta pris per bar vi erbjuder.",
     "step1Title": "Välj din plan.",
-    "step1Desc": "Ställ in hur många barer du vill ha varje månad. Variera — olika antal per månad.",
+    "step1Desc": "Ställ in hur många barer du vill ha varje månad. Variera - olika antal per månad.",
     "step2Title": "Levereras automatiskt varje månad.",
     "step2Desc": "Vi skickar din beställning samma datum varje månad. Inget att tänka på.",
     "step3Title": "Full kontroll, alltid.",
@@ -280,7 +280,7 @@
       "energy": "Energidryck",
       "coffee": "Kaffe"
     },
-    "warning": "Innehåller koffein (90mg per bar). Rekommenderas inte för barn eller gravida. Innehåller mjölk och soja; kan innehålla jordnötter och nötter. Med sötningsmedel — överdriven konsumtion kan ha laxerande effekt."
+    "warning": "Innehåller koffein (90mg per bar). Rekommenderas inte för barn eller gravida. Innehåller mjölk och soja; kan innehålla jordnötter och nötter. Med sötningsmedel - överdriven konsumtion kan ha laxerande effekt."
   },
   "story": {
     "title": "Det började på en båt.",
@@ -374,7 +374,7 @@
     "opening": {
       "titleA": "Vi tänkte aldrig",
       "titleB": "göra en bar.",
-      "body": "Vi förstod aldrig varför det inte fanns något för de stunder man faktiskt behövde fokusera – plugga, jobba, träna. Det var alltid en kompromiss: koffein eller mat, enkelt eller nyttigt. Så vi började fråga oss varför inte lägga allt i en enda bar.",
+      "body": "Vi förstod aldrig varför det inte fanns något för de stunder man faktiskt behövde fokusera - plugga, jobba, träna. Det var alltid en kompromiss: koffein eller mat, enkelt eller nyttigt. Så vi började fråga oss varför inte lägga allt i en enda bar.",
       "alt": "Vi tre"
     },
     "chapters": [
@@ -388,7 +388,7 @@
         "label": "En sommar",
         "titleA": "En sommar,",
         "titleB": "på golfbanan.",
-        "body": "Idén kom faktiskt på en golfbana. Mellan två hål sa Oliver det bara rakt ut – energidryck i ena handen, mellanmål i den andra – \"varför lägger vi inte bara ihop de här?\" Vi sa att det var en hemsk idé i ungefär en vecka. Sen kunde vi inte sluta prata om det."
+        "body": "Idén kom faktiskt på en golfbana. Mellan två hål sa Oliver det bara rakt ut - energidryck i ena handen, mellanmål i den andra - \"varför lägger vi inte bara ihop de här?\" Vi sa att det var en hemsk idé i ungefär en vecka. Sen kunde vi inte sluta prata om det."
       },
       {
         "label": "Sju versioner",
@@ -414,7 +414,7 @@
         },
         {
           "title": "Den ska ge dig en kick.",
-          "body": "En riktig dos koffein, varje gång – ingen smaksättning, ingen känsla. Om den inte väcker dig lite är den inte klar."
+          "body": "En riktig dos koffein, varje gång - ingen smaksättning, ingen känsla. Om den inte väcker dig lite är den inte klar."
         },
         {
           "title": "Inget vi inte kan förklara.",
@@ -426,7 +426,7 @@
       "eyebrow": "Ett meddelande från oss",
       "lines": [
         "Hej,",
-        "Vi är tre bröder från Stockholm, Sverige. Vi gjorde MOAR för att det är något vi själva behövde – genom att plugga, jobba, tävla och de dagar som inte lämnar plats för alla tre.",
+        "Vi är tre bröder från Stockholm, Sverige. Vi gjorde MOAR för att det är något vi själva behövde - genom att plugga, jobba, tävla och de dagar som inte lämnar plats för alla tre.",
         "Vi packar varje box själva. Om något inte stämmer, eller du bara vill säga hej, skriv till oss så svarar någon av oss personligen.",
         "Vi ser var och en av er, och vi är tacksamma att ni är här så tidigt. Tack för att ni följer med oss på den här resan."
       ]
@@ -496,7 +496,7 @@
           "stat": "1",
           "unit": "växt",
           "title": "Det milda ryktet",
-          "body": "Guaranans koffein finns naturligt i fröet – det är inget syntetiskt extrakt som i många energidrycker. Det sitter dessutom tillsammans med tanniner, vilket ofta anges som anledningen till att det känns mjukare, även om forskningen kring den delen inte är entydig."
+          "body": "Guaranans koffein finns naturligt i fröet - det är inget syntetiskt extrakt som i många energidrycker. Det sitter dessutom tillsammans med tanniner, vilket ofta anges som anledningen till att det känns mjukare, även om forskningen kring den delen inte är entydig."
         }
       ]
     },
@@ -587,12 +587,12 @@
       "eyebrow": "Hur mycket är för mycket?",
       "titleA": "En riktig dos.",
       "titleB": "Ingen bonuskopp.",
-      "body": "90 mg är en hel kopp kaffe värt koffein – vi låtsas inte att det är noll. Det betyder bara att baren räknas som en av dagens kaffe, inte en extra ovanpå.",
+      "body": "90 mg är en hel kopp kaffe värt koffein - vi låtsas inte att det är noll. Det betyder bara att baren räknas som en av dagens kaffe, inte en extra ovanpå.",
       "bar": "MOAR-bar",
       "cup": "Kopp kaffe",
       "scaleLabel": "Två kaffe och en MOAR-bar fyller 270 av de 400 mg per dag som anses säkra för friska vuxna",
       "scaleEnd": "400 mg per dag",
-      "caption": "Två kaffe och en MOAR-bar blir 270 mg. EU:s livsmedelssäkerhetsmyndighet bedömer upp till 400 mg per dag som okej för friska vuxna – byt ut ett kaffe mot baren istället för att lägga till den.",
+      "caption": "Två kaffe och en MOAR-bar blir 270 mg. EU:s livsmedelssäkerhetsmyndighet bedömer upp till 400 mg per dag som okej för friska vuxna - byt ut ett kaffe mot baren istället för att lägga till den.",
       "fine": "Rekommenderas inte för barn eller gravida."
     },
     "asked": {

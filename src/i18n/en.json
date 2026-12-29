@@ -42,7 +42,7 @@
     "cta": "Join",
     "success": "YOU'RE ON THE LIST.",
     "successSub": "We'll be in touch soon.",
-    "error": "Something went wrong — please try again.",
+    "error": "Something went wrong - please try again.",
     "eyebrow": "Join the waitlist",
     "titleA": "Be first",
     "titleB": "when it drops.",
@@ -58,12 +58,12 @@
   "waitlistPopup": {
     "eyebrow": "COMING SOON",
     "title": "JOIN THE WAITLIST",
-    "subtitle": "Be the first to know when we launch — no spam, just the moment it drops.",
+    "subtitle": "Be the first to know when we launch - no spam, just the moment it drops.",
     "placeholder": "your@email.com",
     "cta": "JOIN WAITLIST",
     "success": "YOU'RE ON THE LIST.",
     "successSub": "We'll be in touch soon.",
-    "error": "Something went wrong — please try again.",
+    "error": "Something went wrong - please try again.",
     "dismiss": "No thanks",
     "close": "Close"
   },
@@ -109,9 +109,9 @@
     "customPickAmount": "4+ boxes · pick any amount",
     "benefit1": "Delivered monthly, same date",
     "benefit2": "Change quantity before delivery",
-    "benefit3": "Cancel anytime — no fees",
+    "benefit3": "Cancel anytime - no fees",
     "benefit4": "Free shipping on every order",
-    "subscribeCta": "Subscribe & save {{discount}}% — {{price}}/month",
+    "subscribeCta": "Subscribe & save {{discount}}% - {{price}}/month",
     "eachBoxContains": "Each box contains",
     "twelveBars": "12 bars",
     "shipsNote": "Ships within 2–3 business days · Free shipping over 499 kr",
@@ -131,7 +131,7 @@
     "starterPitch": "First time with MOAR? This is where you start.",
     "familyPitch": "A full month of bars, lowest cost per bar we offer.",
     "step1Title": "Pick your plan.",
-    "step1Desc": "Set how many bars you want each month. Mix it up — different quantities per month.",
+    "step1Desc": "Set how many bars you want each month. Mix it up - different quantities per month.",
     "step2Title": "Auto-delivered monthly.",
     "step2Desc": "We send your order on the same date every month. No thinking required.",
     "step3Title": "Full control, always.",
@@ -280,7 +280,7 @@
       "energy": "Energy drink",
       "coffee": "Coffee"
     },
-    "warning": "Contains caffeine (90mg per bar). Not recommended for children or pregnant women. Contains milk and soy; may contain peanuts and nuts. With sweetener — excessive consumption may produce laxative effects."
+    "warning": "Contains caffeine (90mg per bar). Not recommended for children or pregnant women. Contains milk and soy; may contain peanuts and nuts. With sweetener - excessive consumption may produce laxative effects."
   },
   "story": {
     "title": "It started on a boat.",
@@ -374,7 +374,7 @@
     "opening": {
       "titleA": "We never planned to",
       "titleB": "make a bar.",
-      "body": "We never understood why there was nothing for the moments you actually needed to focus — studying, working, training. It was always a trade-off: caffeine or food, convenience or something good for you. So we started asking why not put it all in one bar.",
+      "body": "We never understood why there was nothing for the moments you actually needed to focus - studying, working, training. It was always a trade-off: caffeine or food, convenience or something good for you. So we started asking why not put it all in one bar.",
       "alt": "The three of us"
     },
     "chapters": [
@@ -388,7 +388,7 @@
         "label": "One summer",
         "titleA": "One summer,",
         "titleB": "on the course.",
-        "body": "The idea actually came on a golf course. Between holes, Oliver just blurted it out — energy drink in one hand, snack in the other — \"why don't we just put these in the same thing?\" We told him it was a terrible idea for about a week. Then we couldn't stop talking about it."
+        "body": "The idea actually came on a golf course. Between holes, Oliver just blurted it out - energy drink in one hand, snack in the other - \"why don't we just put these in the same thing?\" We told him it was a terrible idea for about a week. Then we couldn't stop talking about it."
       },
       {
         "label": "Seven versions",
@@ -414,7 +414,7 @@
         },
         {
           "title": "It has to give you a kick.",
-          "body": "A real dose of caffeine, every time — not a flavour, not a vibe. If it doesn't wake you up a little, it isn't done."
+          "body": "A real dose of caffeine, every time - not a flavour, not a vibe. If it doesn't wake you up a little, it isn't done."
         },
         {
           "title": "Nothing we can't explain.",
@@ -426,7 +426,7 @@
       "eyebrow": "A note from us",
       "lines": [
         "Hi,",
-        "We're three brothers from Stockholm, Sweden. We made MOAR because it's something we needed ourselves — through studying, working, competing and the days that don't leave room for all three.",
+        "We're three brothers from Stockholm, Sweden. We made MOAR because it's something we needed ourselves - through studying, working, competing and the days that don't leave room for all three.",
         "We pack every box ourselves. If something's not right, or you just want to say hi, write to us and one of us will answer personally.",
         "We see every one of you, and we're grateful you're here this early. Thank you for joining us on this journey."
       ]
@@ -496,7 +496,7 @@
           "stat": "1",
           "unit": "plant",
           "title": "The gentle reputation",
-          "body": "Guarana's caffeine occurs naturally in the seed — it isn't a synthetic extract like in a lot of energy drinks. It also sits alongside tannins, often given as the reason it feels smoother, though the research on that part is still mixed."
+          "body": "Guarana's caffeine occurs naturally in the seed - it isn't a synthetic extract like in a lot of energy drinks. It also sits alongside tannins, often given as the reason it feels smoother, though the research on that part is still mixed."
         }
       ]
     },
@@ -587,12 +587,12 @@
       "eyebrow": "How much is too much?",
       "titleA": "A real dose.",
       "titleB": "Not a bonus cup.",
-      "body": "90 mg is a genuine cup of coffee's worth — we're not going to pretend it's nothing. It just means the bar counts as one of your coffees for the day, not an extra one stacked on top.",
+      "body": "90 mg is a genuine cup of coffee's worth - we're not going to pretend it's nothing. It just means the bar counts as one of your coffees for the day, not an extra one stacked on top.",
       "bar": "MOAR bar",
       "cup": "Cup of coffee",
       "scaleLabel": "Two coffees and one MOAR bar fill 270 of the 400 mg a day considered safe for healthy adults",
       "scaleEnd": "400 mg a day",
-      "caption": "Two coffees and a MOAR bar add up to 270 mg. The EU food safety authority considers up to 400 mg a day fine for healthy adults — so swap one coffee for the bar instead of adding it in.",
+      "caption": "Two coffees and a MOAR bar add up to 270 mg. The EU food safety authority considers up to 400 mg a day fine for healthy adults - so swap one coffee for the bar instead of adding it in.",
       "fine": "Not recommended for children or pregnant women."
     },
     "asked": {

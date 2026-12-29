@@ -63,7 +63,7 @@ export default function Checkout() {
         if (!product) return null
         const unitPrice = itemUnitPrice(item, product, currency)
         const tag = item.subscription ? ' [MONTHLY SUBSCRIPTION]' : ''
-        return `${item.quantity}x ${t(product.nameKey)}${tag} — ${formatPrice(unitPrice * item.quantity, currency)}`
+        return `${item.quantity}x ${t(product.nameKey)}${tag} - ${formatPrice(unitPrice * item.quantity, currency)}`
       })
       .filter(Boolean)
       .join('\n')
@@ -81,12 +81,12 @@ export default function Checkout() {
       .join('\n')
 
     const subscriptionNote = hasSubscription
-      ? `\n\n⚡ SUBSCRIPTION ORDER — please set up recurring monthly delivery for the items marked above.${planNote ? `\n\nMonthly plan:\n${planNote}` : ''}`
+      ? `\n\n⚡ SUBSCRIPTION ORDER - please set up recurring monthly delivery for the items marked above.${planNote ? `\n\nMonthly plan:\n${planNote}` : ''}`
       : ''
 
     const giftNote = items
       .filter(i => i.gift && (i.gift.name || i.gift.message))
-      .map(i => `🎁 GIFT (${t(getProduct(i.productId)?.nameKey ?? '')}) for ${i.gift!.name || '—'}: "${i.gift!.message || ''}"`)
+      .map(i => `🎁 GIFT (${t(getProduct(i.productId)?.nameKey ?? '')}) for ${i.gift!.name || '-'}: "${i.gift!.message || ''}"`)
       .join('\n')
 
     const emailBody = `New order from ${form.name}\n\n${orderLines}\n\nTotal: ${formatPrice(total, currency)}${subscriptionNote}${giftNote ? `\n\n${giftNote}` : ''}\n\nShipping to:\n${form.name}\n${form.address}\n${form.zip} ${form.city}\n\nContact: ${form.email}`
