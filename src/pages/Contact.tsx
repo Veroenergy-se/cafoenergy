@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
 import { useTranslation } from 'react-i18next'
 import { SITE } from '@/lib/constants'
+import EmailLink from '@/components/shared/EmailLink'
 
 // Contact: a big email link, a short form that sends straight to our inbox via Web3Forms, and socials.
 
@@ -56,12 +57,10 @@ export default function Contact() {
           </h1>
           <p className="mt-8 max-w-[44ch] font-accent text-[clamp(16px,1.5vw,20px)] leading-relaxed">{t('contact.lede')}</p>
           <p className="mt-12 font-accent text-xs uppercase tracking-[0.2em] font-semibold">{t('contact.emailLabel')}</p>
-          <a
-            href={`mailto:${SITE.email}`}
+          <EmailLink
+            email={SITE.email}
             className="mt-3 inline-block font-display uppercase text-[clamp(1rem,3.4vw,2.8rem)] leading-tight [overflow-wrap:anywhere] border-b-[3px] border-accent hover:text-accent transition-colors"
-          >
-            {SITE.email}
-          </a>
+          />
         </div>
       </section>
 

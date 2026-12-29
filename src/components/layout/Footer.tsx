@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { SITE } from '@/lib/constants'
 import MoarLogo from '@/components/shared/MoarLogo'
+import EmailLink from '@/components/shared/EmailLink'
 
 const linkClass = 'text-fg/70 hover:text-accent transition-colors'
 
@@ -68,7 +69,7 @@ export default function Footer() {
             <ul className="mt-4 space-y-2.5">
               <li><a href={SITE.social.instagram} target="_blank" rel="noopener noreferrer" className={linkClass}>Instagram</a></li>
               <li><a href={SITE.social.tiktok} target="_blank" rel="noopener noreferrer" className={linkClass}>TikTok</a></li>
-              <li><a href={`mailto:${SITE.email}`} className={`${linkClass} break-all`}>{SITE.email}</a></li>
+              <li><EmailLink email={SITE.email} className={`${linkClass} break-all`} /></li>
             </ul>
           </div>
         </div>

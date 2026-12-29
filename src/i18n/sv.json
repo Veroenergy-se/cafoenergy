@@ -967,5 +967,8 @@
       "body": "Varför inte testa en box och se själv?",
       "cta": "Handla MOAR"
     }
+  },
+  "common": {
+    "copied": "Kopierat till urklipp!"
   }
 }

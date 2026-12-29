@@ -967,5 +967,8 @@
       "body": "Why not try a box and see for yourself?",
       "cta": "Shop MOAR"
     }
+  },
+  "common": {
+    "copied": "Copied to clipboard!"
   }
 }
