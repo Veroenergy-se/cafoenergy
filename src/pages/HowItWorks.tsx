@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
 import { useTranslation } from 'react-i18next'
 import { motion, useInView, useMotionValueEvent, useReducedMotion, useScroll, useTransform, type MotionValue } from 'framer-motion'
+import ShopNudge from '@/components/shared/ShopNudge'
 
 // The science page: a short scroll story. Each section answers one question a
 // curious buyer has, with numbers, and the page colours fade between sections.
@@ -382,6 +383,7 @@ export default function HowItWorks() {
       <Combo />
       <Choices />
       <HowMuch />
+      <ShopNudge />
       <Asked />
       <End />
     </>

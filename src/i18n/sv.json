@@ -954,5 +954,16 @@
     "body": "Sidan finns inte, eller så har den flyttat. Barerna finns kvar där de ska.",
     "shop": "Till butiken",
     "home": "Till startsidan"
+  },
+  "promo": {
+    "sticky": {
+      "body": "Nyfiken? Testa din första box.",
+      "cta": "Förboka"
+    },
+    "nudge": {
+      "title": "Nyfiken?",
+      "body": "Varför inte testa en box och se själv?",
+      "cta": "Handla MOAR"
+    }
   }
 }

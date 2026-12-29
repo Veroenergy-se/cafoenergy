@@ -4,6 +4,7 @@ import { Helmet } from 'react-helmet-async'
 import { useTranslation } from 'react-i18next'
 import { motion, AnimatePresence } from 'framer-motion'
 import { SITE } from '@/lib/constants'
+import ShopNudge from '@/components/shared/ShopNudge'
 
 // FAQ: the buying questions, in three groups. The science page answers the rest.
 
@@ -100,6 +101,8 @@ export default function FAQ() {
           </div>
         </section>
       ))}
+
+      <ShopNudge />
 
       <section data-tone="cream" className="text-fg py-24 lg:py-32 text-center">
         <div className="page-container">

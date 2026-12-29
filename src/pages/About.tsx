@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
 import { useTranslation } from 'react-i18next'
 import { motion } from 'framer-motion'
+import ShopNudge from '@/components/shared/ShopNudge'
 
 // Our story: told in chapters by the three of us. Colours fade between sections.
 
@@ -242,6 +243,7 @@ export default function About() {
       <Opening />
       <Chapters />
       <Rules />
+      <ShopNudge />
       <Note />
       <LaunchDay />
     </>

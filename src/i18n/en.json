@@ -954,5 +954,16 @@
     "body": "This page doesn't exist, or it moved. The bars are still where they should be.",
     "shop": "Go to the shop",
     "home": "Back to home"
+  },
+  "promo": {
+    "sticky": {
+      "body": "Curious? Try your first box.",
+      "cta": "Pre-order"
+    },
+    "nudge": {
+      "title": "Interested?",
+      "body": "Why not try a box and see for yourself?",
+      "cta": "Shop MOAR"
+    }
   }
 }
