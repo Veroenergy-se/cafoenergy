@@ -38,7 +38,7 @@
     "body": "För att dagen alltid kräver lite mer. Ett kapitel till, ett set till, en timme till. MOAR ger dig det du behöver för att orka."
   },
   "waitlist": {
-    "subtitle": "Försäljningen startar 15 januari. Gå med i väntelistan så mejlar vi dig när MOAR finns att köpa.",
+    "subtitle": "Försäljningen startar 1 februari. Gå med i väntelistan så mejlar vi dig när MOAR finns att köpa.",
     "cta": "Gå med",
     "success": "DU ÄR MED PÅ LISTAN.",
     "successSub": "Vi hör av oss snart.",
@@ -148,7 +148,7 @@
       "Prenumerera och spara upp till 20 %",
       "Fri frakt på prenumerationer",
       "Hoppa över eller avsluta när du vill",
-      "Försäljningsstart 15 januari"
+      "Försäljningsstart 1 februari"
     ],
     "modeSub": "Prenumerera",
     "modeSubNote": "Spara upp till 20 % · fri frakt",
@@ -203,7 +203,7 @@
     "faq": [
       {
         "q": "När skickas det?",
-        "a": "Försäljningen startar 15 januari. Beställningar inom Sverige kommer fram inom 2–4 arbetsdagar."
+        "a": "Försäljningen startar 1 februari. Beställningar inom Sverige kommer fram inom 2–4 arbetsdagar."
       },
       {
         "q": "Kan jag avsluta prenumerationen?",
@@ -234,7 +234,7 @@
     "sheetSum": "{{boxes}} i månaden · {{price}} per leverans",
     "close": "Stäng",
     "dropAgain": "Släpp igen",
-    "launchDate": "15 januari",
+    "launchDate": "1 februari",
     "paceHints": [
       "2–3 i veckan",
       "Varje vardag",
@@ -432,8 +432,8 @@
       ]
     },
     "launch": {
-      "label": "15 januari",
-      "titleA": "15 januari.",
+      "label": "1 februari",
+      "titleA": "1 februari.",
       "titleB": "Dag ett.",
       "body": "De första boxarna skickas på lanseringsdagen. Nästa kapitel skriver vi tillsammans med dig.",
       "shop": "Förbeställ en box",
@@ -719,7 +719,7 @@
         "items": [
           {
             "q": "När skickas den?",
-            "a": "Försäljningen startar 15 januari. Vi skickar inom 2–3 vardagar efter betalning, och beställningar inom Sverige kommer oftast fram 2–4 vardagar efter det."
+            "a": "Försäljningen startar 1 februari. Vi skickar inom 2–3 vardagar efter betalning, och beställningar inom Sverige kommer oftast fram 2–4 vardagar efter det."
           },
           {
             "q": "Vart levererar ni?",
